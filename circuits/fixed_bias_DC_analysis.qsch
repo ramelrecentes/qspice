@@ -88,7 +88,7 @@
   «text (-2500,-900) 1 7 0 0x1000000 -1 -1 "ï»¿.meas IB I(RB)"»
   «text (-2500,-1150) 1 7 0 0x1000000 -1 -1 "ï»¿.meas IC I(RC)"»
   «text (-2500,-1400) 1 7 0 0x1000000 -1 -1 "ï»¿.meas Beta I(RC)/I(RB)"»
-  «text (550,100) 1 7 0 0x1000000 -1 -1 "ï»¿.model PH100 NPN BF=90"»
+  «text (550,100) 1 7 0 0x1000000 -1 -1 "ï»¿.model PH100 NPN BF=100"»
   «text (600,-1200) 1 7 1 0x1000000 -1 -1 "ï»¿Change the value of BF "»
   «text (600,-450) 1 7 1 0x1000000 -1 -1 "ï»¿PH100 is the hypothetical transistor part number"»
   «text (600,-700) 1 7 1 0x1000000 -1 -1 "ï»¿NPN is the transistor type"»
