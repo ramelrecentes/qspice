@@ -32,4 +32,7 @@ IV. About QSPICE
 QSPICE is a circuit simulation software developed by Qorvo. It is a SPICE-based simulator designed for fast and accurate analysis of analog, digital, and mixed-signal circuits.
 https://www.qorvo.com/design-hub/design-tools/interactive/qspice
 
-last update July 2026 
+QSPICE® is a registered trademark of Qorvo US, Inc., now part of Skyworks Solutions, Inc. Qorvo® and Skyworks® are trademarks of their owners.
+Other names are the trademarks of their owners.
+
+Last update Dec 2026 
